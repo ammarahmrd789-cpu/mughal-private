@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payment - MUGHAL PRIVATE</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>MUGHAL PRIVATE</h1>
+<p>Complete Payment</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Send Payment</h2>
+
+<h3 id="planAmount">Selected Plan</h3>
+
+<p><b>JazzCash Name:</b> Amar Ahmad</p>
+
+<p><b>JazzCash Number:</b> 03375422755</p>
+
+<p>Payment send karne ke baad screenshot upload karein:</p>
+
+<input type="file" accept="image/*">
+
+<br><br>
+
+<button onclick="alert('Payment Submitted Successfully')">
+Submit
+</button>
+
+</div>
+
+</div>
+
+
+<script>
+
+let params = new URLSearchParams(window.location.search);
+
+let plan = params.get("plan");
+
+if(plan){
+document.getElementById("planAmount").innerHTML =
+"Investment Plan: " + plan + " Rs";
+}
+
+</script>
+
+</body>
+</html>0
